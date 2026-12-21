@@ -51,8 +51,6 @@ const orgSchema = {
   description:
     "A content hub covering real spray foam insulation industry competitions and awards, connecting homeowners to award-caliber, vetted installers. Backed by Contractors Choice Agency.",
   url: site.url,
-  telephone: site.phoneDigits,
-  email: site.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.address.street,
