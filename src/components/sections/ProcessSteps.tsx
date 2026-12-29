@@ -19,7 +19,7 @@ const steps = [
   },
   {
     number: "04",
-    title: "Get a Written Quote to That Standard",
+    title: "Get a Written Quote",
     text: "A matched installer walks the property and quotes the work. Ask the installer for the written warranty.",
   },
 ];
