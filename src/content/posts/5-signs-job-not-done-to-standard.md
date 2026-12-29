@@ -32,4 +32,4 @@ Foam residue on trim, flooring, or fixtures that weren't properly masked is a vi
 
 Any single item here might have a reasonable explanation. Document what you see with photos and raise it directly with the installer — a professional operation will investigate and address a legitimate quality concern, while resistance to even discussing it is itself a signal worth taking seriously.
 
-[Learn what real competition judges actually look for](/topics/what-judges-look-for), or [find a vetted installer](/find-an-installer) for your next project.
+[Learn what real competition judges actually look for](/topics/what-judges-look-for), or [find an independent installer](/find-an-installer) for your next project.

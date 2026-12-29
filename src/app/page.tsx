@@ -29,7 +29,7 @@ const homeFAQs = [
   {
     question: "How do I find a top-rated spray foam contractor near me?",
     answer:
-      "Verify manufacturer certification through the manufacturer's directory, ask specific process questions, get multiple quotes for the same specified scope, and independently verify license and insurance — or use a pre-vetted installer network.",
+      "Verify manufacturer certification through the manufacturer's directory, ask specific process questions, get multiple quotes for the same specified scope, and independently verify license and insurance — or use CCA's installer network.",
   },
   {
     question: "What's the difference between certification and a competition win?",
@@ -50,7 +50,7 @@ export default function HomePage() {
 
       <Hero
         title="The Real Industry Standard for Spray Foam Excellence"
-        subtitle="SPFA's National Industry Excellence Awards. The Top Gun spray competition. Real events, real judging standards. We cover them honestly, and connect you with installers held to that same standard — backed by Contractors Choice Agency's 20+ years of contractor experience."
+        subtitle="SPFA's National Industry Excellence Awards. The Top Gun spray competition. Real events, real judging standards. We cover them honestly, and connect you with independent installers — backed by Contractors Choice Agency's 20+ years of contractor experience."
         image="/images/hero-competition-spray.jpg"
         imageAlt="A technician spray-applying foam insulation at a professional job site"
       />

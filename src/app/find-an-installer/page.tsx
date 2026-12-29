@@ -7,14 +7,14 @@ import { FadeIn } from "@/components/animations/FadeIn";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Find an Award-Caliber Installer",
-  description: `Get matched with a vetted, award-caliber spray foam installer from CCA's network — free, no obligation.`,
+  title: "Find an Independent Installer",
+  description: `Get matched with an independent spray foam installer from CCA's network — free, no obligation.`,
 };
 
 const steps = [
-  "We match your project to an insured, certified installer in CCA's network near you.",
+  "We match your project to an independent installer in CCA's network near you.",
   "You get a call within one business day to schedule a free on-site walkthrough.",
-  "You receive a written quote held to the same standard the real competitions judge against.",
+  "You receive a written quote. Ask the installer for the written warranty.",
 ];
 
 export default function FindAnInstallerPage() {
@@ -26,10 +26,10 @@ export default function FindAnInstallerPage() {
         <div className="max-w-4xl mx-auto px-4 md:px-6 text-center">
           <FadeIn>
             <p className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Free Installer Match</p>
-            <h1 className="text-4xl md:text-6xl font-heading font-bold">Find an Award-Caliber Installer</h1>
+            <h1 className="text-4xl md:text-6xl font-heading font-bold">Find an Independent Installer</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Now that you know the real standard, get connected with an installer who already
-              meets it &mdash; free, and with no obligation.
+              Now that you know the real standard, get connected with an independent
+              installer &mdash; free, and with no obligation.
             </p>
           </FadeIn>
         </div>

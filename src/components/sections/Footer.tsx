@@ -26,7 +26,7 @@ export function Footer() {
             </Link>
             <p className="mt-4 text-sm text-ink-foreground/70 leading-relaxed max-w-xs">
               Covering the real spray foam industry competitions and awards, and connecting
-              homeowners to award-caliber installers. Backed by Contractors Choice Agency.
+              homeowners to independent installers. Backed by Contractors Choice Agency.
             </p>
             <div className="mt-6 space-y-3">
               <p className="flex items-start gap-2 text-sm text-ink-foreground/80">

@@ -22,7 +22,7 @@ function fade(delay: number, prefersReduced: boolean | null) {
   };
 }
 
-export function Hero({ title, subtitle, image, imageAlt, primaryCTA = "Find an Award-Caliber Installer", primaryHref = "/find-an-installer" }: HeroProps) {
+export function Hero({ title, subtitle, image, imageAlt, primaryCTA = "Find an Independent Installer", primaryHref = "/find-an-installer" }: HeroProps) {
   const prefersReduced = useReducedMotion();
 
   return (

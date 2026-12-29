@@ -28,4 +28,4 @@ If a contractor recommends the same product for every job regardless of assembly
 
 Ask directly: "Why closed-cell (or open-cell) for my specific project?" A confident, assembly-specific answer referencing your climate, cavity type, or vapor-control needs is a strong positive signal — closer to the kind of technical fluency the real competitions are ultimately testing for.
 
-[Read the full guide on what to look for in a contractor](/topics/find-a-top-rated-contractor), or [get matched with an award-caliber installer](/find-an-installer).
+[Read the full guide on what to look for in a contractor](/topics/find-a-top-rated-contractor), or [get matched with an independent installer](/find-an-installer).

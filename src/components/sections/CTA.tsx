@@ -13,9 +13,9 @@ interface CTAProps {
 }
 
 export function CTA({
-  title = "Ready for Competition-Caliber Work?",
-  description = "Get matched with an award-caliber installer from CCA's network — free, no obligation, and held to the same standard the real competitions judge against.",
-  primaryCTA = "Find an Award-Caliber Installer",
+  title = "Ready to Find an Installer?",
+  description = "Get matched with an independent installer from CCA's network — free, no obligation.",
+  primaryCTA = "Find an Independent Installer",
   primaryHref = "/find-an-installer",
 }: CTAProps) {
   return (

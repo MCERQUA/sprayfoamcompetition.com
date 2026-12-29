@@ -14,13 +14,13 @@ const steps = [
   },
   {
     number: "03",
-    title: "Get Matched With a Vetted Installer",
-    text: "Tell us about your project and we'll connect you with an award-caliber installer from CCA's network &mdash; free, no obligation.",
+    title: "Get Matched With an Independent Installer",
+    text: "Tell us about your project and we'll connect you with an independent installer from CCA's network &mdash; free, no obligation.",
   },
   {
     number: "04",
     title: "Get a Written Quote to That Standard",
-    text: "A matched installer walks the property and quotes work held to the same standard the real competitions judge against.",
+    text: "A matched installer walks the property and quotes the work. Ask the installer for the written warranty.",
   },
 ];
 

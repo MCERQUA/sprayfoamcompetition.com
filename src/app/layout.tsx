@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.businessName}`,
   },
   description:
-    "Covering the real spray foam industry competitions and awards — SPFA's National Industry Excellence Awards, the Top Gun spray contest — and connecting homeowners to award-caliber, vetted installers.",
+    "Covering the real spray foam industry competitions and awards — SPFA's National Industry Excellence Awards, the Top Gun spray contest — and connecting homeowners to independent installers.",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: site.businessName,
     title: `${site.businessName} — The Real Industry Standard for Spray Foam Excellence`,
     description:
-      "Covering the real spray foam industry competitions and awards, and connecting homeowners to award-caliber, vetted installers.",
+      "Covering the real spray foam industry competitions and awards, and connecting homeowners to independent installers.",
     images: [
       {
         url: "/images/hero-competition-spray.jpg",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.businessName} — The Real Industry Standard`,
     description:
-      "Covering the real spray foam industry competitions and awards, and connecting homeowners to award-caliber, vetted installers.",
+      "Covering the real spray foam industry competitions and awards, and connecting homeowners to independent installers.",
     images: ["/images/hero-competition-spray.jpg"],
   },
   robots: {
@@ -49,7 +49,7 @@ const orgSchema = {
   "@type": "Organization",
   name: site.businessName,
   description:
-    "A content hub covering real spray foam insulation industry competitions and awards, connecting homeowners to award-caliber, vetted installers. Backed by Contractors Choice Agency.",
+    "A content hub covering real spray foam insulation industry competitions and awards, connecting homeowners to independent installers. Backed by Contractors Choice Agency.",
   url: site.url,
   address: {
     "@type": "PostalAddress",

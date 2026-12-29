@@ -11,7 +11,7 @@ import { Trophy, ShieldCheck, Ruler } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `${site.businessName} covers the real spray foam industry competitions and connects homeowners to award-caliber installers, backed by Contractors Choice Agency.`,
+  description: `${site.businessName} covers the real spray foam industry competitions and connects homeowners to independent installers, backed by Contractors Choice Agency.`,
 };
 
 const values = [
@@ -49,12 +49,12 @@ export default function AboutPage() {
               Industry Excellence Awards, the live Top Gun spray contest at the annual SprayFoam
               Convention &amp; Expo, and regional championships. {site.businessName} covers this
               landscape as trade journalism, translates the judging standards into a practical
-              checklist for homeowners, and connects you with installers held to that same standard.
+              checklist for homeowners, and connects you with independent installers.
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
               We're not SPFA and don't run or judge any competition. We're backed by Contractors
               Choice Agency, bringing over 20 years of former-contractor experience to every guide.
-              When you're ready to talk to someone, we connect you with a certified, insured
+              When you're ready to talk to someone, we connect you with an independent
               installer from CCA's network &mdash; free, with no obligation.
             </p>
           </FadeIn>
@@ -94,7 +94,7 @@ export default function AboutPage() {
           <FadeIn>
             <h2 className="text-3xl md:text-5xl font-heading font-bold">Serving Homeowners Nationwide</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              CCA's certified installer network reaches homeowners across the country &mdash; the
+              CCA's independent installer network reaches homeowners across the country &mdash; the
               fastest way to get matched is a free installer request.
             </p>
           </FadeIn>

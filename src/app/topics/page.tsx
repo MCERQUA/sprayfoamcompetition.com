@@ -36,7 +36,7 @@ export default function TopicsIndexPage() {
             <h1 className="text-4xl md:text-6xl font-heading font-bold">Real Competitions, Real Standards</h1>
             <p className="mt-4 text-lg text-muted-foreground">
               Six honest guides to the real spray foam industry awards, judging criteria, and how to
-              find an installer held to that same standard.
+              find an independent installer.
             </p>
           </FadeIn>
         </div>

@@ -167,9 +167,9 @@ export const topicContent: Record<string, TopicContent> = {
         ],
       },
       {
-        heading: "The Fastest Path: A Vetted Referral",
+        heading: "The Fastest Path: A Referral",
         paragraphs: [
-          "If you'd rather skip the research and go straight to a pre-vetted option, CCA's installer network connects homeowners with certified, insured spray foam installers held to the same quality standards covered throughout this site — free, with no obligation to move forward.",
+          "If you'd rather skip the research and go straight to a referral, CCA's installer network connects homeowners with independent spray foam installers — free, with no obligation to move forward.",
         ],
       },
     ],
@@ -177,12 +177,12 @@ export const topicContent: Record<string, TopicContent> = {
       "Verify manufacturer certification through the manufacturer's own directory, not just the contractor's claim.",
       "A contractor who applies real quality discipline can describe their process specifically — vague answers are a real signal.",
       "Get multiple quotes for the same specified scope (foam type, thickness, coverage) to compare fairly.",
-      "Verify license and insurance independently, and consider a pre-vetted referral to skip the research.",
+      "Verify license and insurance independently, and consider a referral to an independent installer.",
     ],
     faqs: [
       {
         question: "How do I find a top-rated spray foam contractor near me?",
-        answer: "Verify manufacturer certification through the manufacturer's directory, ask specific process questions, get multiple quotes for the same specified scope, and independently verify license and insurance — or use a pre-vetted installer network.",
+        answer: "Verify manufacturer certification through the manufacturer's directory, ask specific process questions, get multiple quotes for the same specified scope, and independently verify license and insurance — or use an independent installer network.",
       },
       {
         question: "Are online reviews enough to judge a spray foam contractor?",
